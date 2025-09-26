@@ -1,0 +1,1 @@
+# CNN-ile-orman-yang-n-tespit-modeli
